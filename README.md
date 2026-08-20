@@ -34,6 +34,8 @@ Python, Flask, HTML/CSS/JS, PyInstaller.
 
 ## Visual overview
 
+![Static Regulator Engineering Calculator](assets/static-regulator-hero.png)
+
 ![Static regulator schematic](assets/static-regulator-schematic.png)
 
 ## Demo
