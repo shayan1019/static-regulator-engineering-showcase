@@ -32,6 +32,10 @@ flowchart LR
 
 Python, Flask, HTML/CSS/JS, PyInstaller.
 
+## Visual overview
+
+![Static regulator schematic](assets/static-regulator-schematic.png)
+
 ## Demo
 
 No screenshots are included yet — this section is reserved for a future UI screenshot using synthetic/illustrative input values, once one is captured and reviewed for anything factory-specific before publishing.
