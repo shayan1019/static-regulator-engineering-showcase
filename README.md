@@ -1,5 +1,13 @@
 # Static Regulator Engineering Calculator (Sanitized Engineering Showcase)
 
+**Power electronics · Static voltage regulators · Engineering calculation UI · Python / Flask**
+
+[Architecture](#architecture) · [Engineering contribution](#engineering-contribution) · [Engineering portfolio](https://github.com/shayan1019)
+
+Explore the design of a Windows-packaged engineering calculation tool for single- and three-phase static regulators. Documentation showcase only; not a certified sizing authority or a downloadable calculator.
+
+![Static Regulator Engineering Calculator](assets/static-regulator-hero.png)
+
 > A private power-electronics engineering calculator presented as a public, architecture-first case study.
 
 This project is a desktop engineering tool built from hands-on static voltage regulator production and repair experience — it automates a set of calculations that would otherwise be done manually during regulator sizing and configuration work.
@@ -34,13 +42,15 @@ Python, Flask, HTML/CSS/JS, PyInstaller.
 
 ## Visual overview
 
-![Static Regulator Engineering Calculator](assets/static-regulator-hero.png)
-
 ![Static regulator schematic](assets/static-regulator-schematic.png)
 
 ## Demo
 
 No screenshots are included yet — this section is reserved for a future UI screenshot using synthetic/illustrative input values, once one is captured and reviewed for anything factory-specific before publishing.
+
+## Explore and give feedback
+
+This is a public engineering showcase, not an installable product. If you find the architecture useful, consider starring the repository. Questions and non-sensitive feedback are welcome through [GitHub Issues](https://github.com/shayan1019/static-regulator-engineering-showcase/issues). Please do not request or post private operational data.
 
 ## License
 
